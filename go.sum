@@ -1,0 +1,9 @@
+github.com/anssihalmeaho/funl v0.0.0-20261015162918-580a8534b8cf h1:w/lojIDYVvRSFhsUvAb2hRsWz/BNrsz/zfi4oiX3tLc=
+github.com/anssihalmeaho/funl v0.0.0-20261015162918-580a8534b8cf/go.mod h1:SevtaFG7hTkO2bXO4IBwSwTytjhociDXtxisSYZD82g=
+github.com/anssihalmeaho/kivi v0.0.0-20261207141840-173e1a22c111 h1:f0dOvOSTb/p6eAacZb8W7Cx6ahxECApJ7pQBdqcsW40=
+github.com/anssihalmeaho/kivi v0.0.0-20261207141840-173e1a22c111/go.mod h1:l1lwvQXuy2KpMf2qPl2RiogWGxFLKHyA0s2TBBegPK0=
+github.com/gofrs/uuid/v5 v5.4.0 h1:EfbpCTjqMuGyq5ZJwxqzn3Cbr2d0rUZU7v5ycAk/e/0=
+github.com/gofrs/uuid/v5 v5.4.0/go.mod h1:CDOjlDMVAtN56jqyRUZh58JT31Tiw7/oQyEXZV+9bD8=
+gopkg.in/check.v1 v0.0.0-20161208181325-20d25e280405/go.mod h1:Co6ibVJAznAaIkqp8huTwlJQCZ016jof/cbN4VW5Yz0=
+gopkg.in/yaml.v3 v3.0.1 h1:fxVm/GzAzEWqLHuvctI91KS9hhNmmWOoWu0XTYJS7CA=
+gopkg.in/yaml.v3 v3.0.1/go.mod h1:K4uyk7z7BCEPqu6E+C64Yfv1cQ7kz7rIZviUmN+EgEM=
